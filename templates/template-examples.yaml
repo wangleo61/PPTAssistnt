@@ -1,0 +1,81 @@
+# Example Custom Templates Configuration
+
+minimal_corporate:
+  id: minimal_corporate
+  name: Minimal Corporate
+  description: Clean, minimal design for corporate presentations
+  theme: corporate
+  structure:
+    - Title Slide
+    - Executive Summary
+    - Key Points
+    - Conclusion
+  colors:
+    primary: "#1E3A8A"
+    secondary: "#64748B"
+    accent: "#059669"
+    background: "#FFFFFF"
+    text: "#374151"
+  fonts:
+    heading: "Segoe UI"
+    body: "Segoe UI"
+  suitableFor:
+    - corporate
+    - executive
+    - formal
+    - minimal
+
+vibrant_creative:
+  id: vibrant_creative
+  name: Vibrant Creative
+  description: Bold and colorful design for creative presentations
+  theme: creative
+  structure:
+    - Eye-catching Title
+    - Creative Brief
+    - Concept Development
+    - Visual Examples
+    - Impact & Results
+  colors:
+    primary: "#EC4899"
+    secondary: "#8B5CF6"
+    accent: "#F59E0B"
+    background: "#FEF3C7"
+    text: "#1F2937"
+  fonts:
+    heading: "Montserrat"
+    body: "Open Sans"
+  suitableFor:
+    - creative
+    - marketing
+    - advertising
+    - design
+    - artistic
+
+tech_dark:
+  id: tech_dark
+  name: Tech Dark Theme
+  description: Modern dark theme for technical presentations
+  theme: modern
+  structure:
+    - System Overview
+    - Architecture
+    - Technical Specifications
+    - Implementation
+    - Performance Metrics
+    - Future Roadmap
+  colors:
+    primary: "#06B6D4"
+    secondary: "#10B981"
+    accent: "#F59E0B"
+    background: "#1F2937"
+    text: "#F3F4F6"
+  fonts:
+    heading: "JetBrains Mono"
+    body: "Inter"
+  suitableFor:
+    - technical
+    - developer
+    - system
+    - architecture
+    - coding
